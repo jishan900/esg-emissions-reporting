@@ -1,0 +1,18 @@
+# Databricks Asset Bundle for the ESG emissions reporting project
+bundle:
+  name: esg_emissions_reporting            
+include:
+  - resources/*.yml    
+
+variables:
+  catalog:
+    description: Unity Catalog catalog (the building)
+    default: practice_cat_stag            
+  reporting_schema:
+    description: Schema for bronze, silver and gold tables (the office)
+    default: esg_reporting           
+
+targets:
+  dev:                      
+    mode: development
+    default: true

@@ -1,0 +1,7 @@
+# Schemas managed by the bundle (one per environment)
+resources:
+  schemas:
+    esg_reporting:                     # internal name the bundle uses
+      catalog_name: ${var.catalog}        
+      name: ${var.reporting_schema}                
+      comment: Bronze, silver and gold tables for ESG emissions reporting
